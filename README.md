@@ -1,5 +1,5 @@
-# advent-of-code-2025
-Just me solving advent of code 2025. Mostly in c++, sometimes in python.
+# advent-of-code
+Just me solving advent of code.
 
 https://adventofcode.com/
 
