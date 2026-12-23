@@ -4,7 +4,7 @@ use std::collections::HashMap;
 use std::fs;
 
 fn main() {
-    let input = fs::read_to_string("input.txt").expect("failed to read input.txt");
+    let input = fs::read_to_string("input_part2.txt").expect("failed to read input.txt");
     let mut counts: HashMap<i64, i64> = HashMap::new();
 
     for i in input.split_whitespace() {
@@ -16,10 +16,11 @@ fn main() {
 
     items.sort_by_key(|pair| pair.1);
     items.reverse();
+
+    let len = items.len();
     
-    let answer = items[0].0 * items[1].0 * items[2].0;
+    let answer = items[len-1].0 * items[len-2].0 * items[len-3].0;
     println!("Answer: {}", answer);
 }
 
-
-# answer : 294403265
+// answer : 27766011
